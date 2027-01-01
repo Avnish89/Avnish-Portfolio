@@ -1,14 +1,71 @@
-# Avnish Yadav — QA Portfolio (v2)
- 
-## Run
-Back up your current folder, extract this ZIP and replace index.html, style.css and script.js together.
-Open index.html or start VS Code Live Server. No build tools or dependencies required.
+# Avnish Yadav | QA Engineer Portfolio
 
-## Edit
-- index.html: portfolio content, projects, experience, contact links.
-- style.css: original layout followed by a commented Portfolio 2.0 refinement layer.
-- script.js: mobile menu, project filtering, scroll effects and navigation.
- 
-Before publishing, confirm experience details, email and LinkedIn URL. Add your actual GitHub profile and resume when available.
-Project cards describe planned or in-progress demo work; link evidence only after completion.
-Google fonts are optional; the site uses local font fallbacks if they are unavailable.
+Welcome to my personal portfolio! I am a Software Testing Professional with 3 years of experience in Manual Testing, API Testing, Database Testing and Quality Assurance.
+
+This portfolio showcases my professional experience, technical skills, testing approach and practical QA projects.
+
+## Live Portfolio
+
+[Visit My Portfolio](YOUR_LIVE_WEBSITE_URL)
+
+## Technical Skills
+
+- Manual and Functional Testing
+- Regression, Integration, Smoke and Sanity Testing
+- REST API Testing using Postman
+- Database Testing using SQL and T-SQL
+- Test Case Design and Execution
+- Defect Management using JIRA
+- SDLC, STLC and Agile Methodologies
+- Playwright with JavaScript (Currently Learning)
+
+## Portfolio Features
+
+- Modern and responsive website design
+- Interactive project filters
+- Professional experience timeline
+- Smooth scrolling and subtle animations
+- Mobile-friendly navigation
+- Professional contact section
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- GitHub Pages
+
+## Project Structure
+
+```text
+qa-portfolio/
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+```
+
+## QA Projects
+
+- E-commerce Application Testing
+- Payment Gateway Testing
+- REST API Validation
+- Browser Automation using Playwright
+
+Practical project documentation and test evidence will be added as the projects are completed.
+
+## Getting Started
+
+Clone or download this repository and open `index.html` in your browser.
+
+Alternatively, use the Live Server extension in Visual Studio Code.
+
+## Connect With Me
+
+- [LinkedIn](https://linkedin.com/in/avnish-yadav-5083a7183)
+
+## Author
+
+**Avnish Yadav**
+
+QA Engineer | Ensuring Quality Through Testing
